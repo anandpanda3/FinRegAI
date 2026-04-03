@@ -64,4 +64,5 @@
 //   );
 // };
 
+const PDFSplitter = () => null;
 export default PDFSplitter;

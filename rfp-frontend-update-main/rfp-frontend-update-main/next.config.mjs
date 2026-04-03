@@ -1,5 +1,4 @@
-import path from 'path';
-import(path.join(process.cwd(), 'src', 'env.mjs'));
+import './src/env.mjs';
 
 /** @type {import("next").NextConfig} */
 const config = {

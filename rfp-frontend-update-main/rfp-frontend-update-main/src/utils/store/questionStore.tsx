@@ -134,8 +134,7 @@ const useQuestionStore = create<QuestionState>()(
       setQuestions: (queries) => set({ queries }),
     }),
     {
-      name: 'questions-storage', 
-      getStorage: () => localStorage,
+      name: 'questions-storage',
     }
   )
 );

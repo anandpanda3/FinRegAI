@@ -13,7 +13,7 @@ const HomePage = () => {
   return (
     <div className={styles.homeContainer}>
       <h1>Welcome to the Home Page</h1>
-      <button onClick={handleStart}>Go to Documents</button>
+      <button className={styles.startButton} onClick={handleStart}>Go to Documents</button>
     </div>
   );
 };
