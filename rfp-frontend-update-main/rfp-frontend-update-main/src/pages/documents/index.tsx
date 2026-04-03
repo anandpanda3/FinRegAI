@@ -6,14 +6,15 @@ import DisplayMultiplePdfs from "~/components/pdf-viewer/DisplayMultiplePdfs";
 import { BiArrowBack } from "react-icons/bi";
 import useIsMobile from "~/hooks/utils/useIsMobile";
 import { backendClient } from "~/api/backend";
-import { useQuestionStore, clearData } from "~/utils/store/questionStore";
+import { useQuestionStore, clearData, type Chunk } from "~/utils/store/questionStore";
 import MobileWarningComponent from "~/components/document/MobileWarningComponent";
 import { useAuth } from "@clerk/nextjs";
 import dynamic from 'next/dynamic';
 import styles from '~/components/ui/Layout.module.css';
 
 // Use dynamic import for `Split` component
-const Split = dynamic(() => import('a-multilayout-splitter').then(mod => mod.Split), { ssr: false });
+// eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-return
+const Split = dynamic(() => import('a-multilayout-splitter').then(mod => mod.Split) as any, { ssr: false }) as any;
 
 export interface PdfData {
   pdf_name: string;
